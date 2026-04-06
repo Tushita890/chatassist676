@@ -2,7 +2,7 @@ from flask import Flask, render_template, request
 import google.generativeai as genai
 
 # Replace with your actual API key
-genai.configure(api_key="AIzaSyAWvU1306icJR4CToxOi9LPSWgGesKiUiY")
+genai.configure(api_key="")
 
 # Choose a Gemini model
 model = genai.GenerativeModel("gemini-3.1-flash-lite-preview")
